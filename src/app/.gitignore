@@ -1,0 +1,31 @@
+# Node modules
+node_modules/
+
+# Next.js build folder
+.next/
+
+# Local environment variables (API keys, secrets)
+.env.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Editor directories and files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Optional: public fonts or large assets if you don't want to push them
+public/fonts/
+
+# Optional: package lock files if using yarn
+yarn.lock
